@@ -8,6 +8,13 @@
 
 从 [Releases](https://github.com/ADeepblue/blueprint-release/releases/latest) 下载最新的 `Blueprint-<版本>-win64.zip`，解压后运行 `Blueprint.exe`。
 
+## DSH 插件
+
+- Release 附件里的 `dsh-blueprint-view-<版本>.tgz` 是 DSH 插件包；支持 DSH 桌面端，并按 DSH Go 2.2.0（内置 DSH 0.3.0-rc.2）的 Web 插件面板入口适配。
+- Android 本机：DSH Go → **插件 → 已安装 → 从本地导入**，选择 `.tgz`；也可在终端执行 `dsh plugin --profile web add <文件路径>`。装好后在对话详情 → **Plugins** 打开 Blueprint。
+- 触控：单指点选，拖空白画布平移，双指缩放。Android 真机验证待补；插件在 DSH Go 里是 WebView 视图，不是原生 `dshGo` 面板。
+- 插件包内包含插件源码（DSH Go 导入格式需要）；app 源码仍不公开。
+
 ## 用
 
 1. 双击 `Blueprint.exe`（便携版，解压即用；首次运行 Windows 可能提示“未知发布者”，选“仍要运行”）。
