@@ -1,0 +1,8 @@
+﻿blueprints/
+*.flow
+*.tflow
+*.seq
+node_modules/
+dist/
+dist2/
+*.zip
